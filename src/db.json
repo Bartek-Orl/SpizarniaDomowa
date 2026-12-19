@@ -1,0 +1,61 @@
+{
+  "kategorie": [
+    { "id": 1, "nazwa": "Nabiał" },
+    { "id": 2, "nazwa": "Napoje" },
+    { "id": 3, "nazwa": "Przyprawy" },
+    { "id": 4, "nazwa": "Pieczywo" }
+  ],
+  "produkty": [
+    {
+      "id": 1,
+      "nazwa": "Mleko",
+      "ilosc": 2,
+      "miara": "l",
+      "kategoriaId": 1,
+      "dataWaznosci": "2026-12-25",
+      "czyWTerminie": true,
+      "notatka": ""
+    },
+    {
+      "id": 2,
+      "nazwa": "Sok pomarańczowy",
+      "ilosc": 0,
+      "miara": "l",
+      "kategoriaId": 2,
+      "dataWaznosci": "2026-12-30",
+      "czyWTerminie": true,
+      "notatka": ""
+    },
+    {
+      "id": 3,
+      "nazwa": "Jogurt naturalny",
+      "ilosc": 1,
+      "miara": "szt.",
+      "kategoriaId": 1,
+      "dataWaznosci": "2026-12-10",
+      "czyWTerminie": false,
+      "notatka": ""
+    },
+    {
+      "id": 4,
+      "nazwa": "Chleb bialy",
+      "ilosc": 1,
+      "miara": "szt.",
+      "kategoriaId": 4,
+      "dataWaznosci": "2027-01-15",
+      "czyWTerminie": true,
+      "notatka": ""
+    }
+  ],
+  "wyrzucone": [
+    {
+      "id": 1,
+      "nazwa": "Chleb żytni",
+      "ilosc": 1,
+      "miara": "szt.",
+      "kategoriaId": 4,
+      "dataWyrzucenia": "2026-12-15",
+      "powodWyrzucenia": "Przeterminowany"
+    }
+  ]
+}
